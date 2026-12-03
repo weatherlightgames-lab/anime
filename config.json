@@ -3,15 +3,15 @@
  "imagens": {
   "kaguya-sama": {
    "src": "/img/anime/kaguya-sama.webp",
-   "foco": "50% 30%"
+   "foco": "48% 45%"
   },
   "apothecary-diaries": {
    "src": "/img/anime/apothecary-diaries.webp",
-   "foco": "50% 25%"
+   "foco": "55% 30%"
   },
   "ramparts-of-ice": {
    "src": "/img/anime/ramparts-of-ice.webp",
-   "foco": "50% 40%"
+   "foco": "50% 25%"
   }
  },
  "equipa": [
