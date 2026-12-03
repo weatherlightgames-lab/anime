@@ -48,6 +48,46 @@
   "demon-slayer": {
    "src": "/img/anime/demon-slayer.webp",
    "foco": "50% 35%"
+  },
+  "gundam": {
+   "src": "/img/anime/gundam.webp",
+   "foco": "50% 30%"
+  },
+  "oshi-no-ko": {
+   "src": "/img/anime/oshi-no-ko.webp",
+   "foco": "45% 45%"
+  },
+  "dragon-ball": {
+   "src": "/img/anime/dragon-ball.webp",
+   "foco": "45% 30%"
+  },
+  "naruto": {
+   "src": "/img/anime/naruto.webp",
+   "foco": "35% 35%"
+  },
+  "solo-leveling": {
+   "src": "/img/anime/solo-leveling.webp",
+   "foco": "65% 30%"
+  },
+  "slime": {
+   "src": "/img/anime/slime.webp",
+   "foco": "45% 30%"
+  },
+  "jojo": {
+   "src": "/img/anime/jojo.webp",
+   "foco": "50% 35%"
+  },
+  "sakamoto-days": {
+   "src": "/img/anime/sakamoto-days.webp",
+   "foco": "55% 15%"
+  },
+  "evangelion": {
+   "src": "/img/anime/evangelion.webp",
+   "foco": "60% 30%"
+  },
+  "re-zero": {
+   "src": "/img/anime/re-zero.webp",
+   "foco": "50% 20%"
   }
  },
  "equipa": [
