@@ -12,7 +12,6 @@
 - [Pokémon em Évora](https://anime.weatherlightgames.pt/pokemon/): 15 produtos disponíveis
 - [Chainsaw Man em Évora](https://anime.weatherlightgames.pt/chainsaw-man/): 11 produtos disponíveis
 - [Spy x Family em Évora](https://anime.weatherlightgames.pt/spy-x-family/): 9 produtos disponíveis
-- [Gundam em Évora](https://anime.weatherlightgames.pt/gundam/): 80 produtos disponíveis
 - [Demon Slayer em Évora](https://anime.weatherlightgames.pt/demon-slayer/): 6 produtos disponíveis
 - [Haikyu!! em Évora](https://anime.weatherlightgames.pt/haikyu/): 6 produtos disponíveis
 - [That Time I Got Reincarnated as a Slime em Évora](https://anime.weatherlightgames.pt/slime/): 6 produtos disponíveis
@@ -22,6 +21,7 @@
 - [JoJo's Bizarre Adventure em Évora](https://anime.weatherlightgames.pt/jojo/): 3 produtos disponíveis
 - [Naruto em Évora](https://anime.weatherlightgames.pt/naruto/): 3 produtos disponíveis
 - [Solo Leveling em Évora](https://anime.weatherlightgames.pt/solo-leveling/): 3 produtos disponíveis
+- [Gundam em Évora](https://anime.weatherlightgames.pt/gundam/): 80 produtos disponíveis
 - [Evangelion em Évora](https://anime.weatherlightgames.pt/evangelion/): 1 produtos disponíveis
 - [Re:Zero em Évora](https://anime.weatherlightgames.pt/re-zero/): 1 produtos disponíveis
 - [Sailor Moon em Évora](https://anime.weatherlightgames.pt/sailor-moon/): 1 produtos disponíveis
@@ -29,6 +29,8 @@
 
 ## Mais
 
+- [Prendas de anime por preço](https://anime.weatherlightgames.pt/prendas/)
+- [Anime in Évora (English)](https://anime.weatherlightgames.pt/en/)
 - [Novidades Weatherlight](https://novidades.weatherlightgames.pt/)
 - [Eventos e torneios]( https://eventos.weatherlightgames.pt/)
 - [Loja online](https://www.weatherlightgames.pt/)
