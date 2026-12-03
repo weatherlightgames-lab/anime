@@ -12,6 +12,42 @@
   "ramparts-of-ice": {
    "src": "/img/anime/ramparts-of-ice.webp",
    "foco": "50% 25%"
+  },
+  "one-piece": {
+   "src": "/img/anime/one-piece.webp",
+   "foco": "40% 30%"
+  },
+  "hatsune-miku": {
+   "src": "/img/anime/hatsune-miku.webp",
+   "foco": "45% 35%"
+  },
+  "frieren": {
+   "src": "/img/anime/frieren.webp",
+   "foco": "50% 35%"
+  },
+  "jujutsu-kaisen": {
+   "src": "/img/anime/jujutsu-kaisen.webp",
+   "foco": "50% 45%"
+  },
+  "dandadan": {
+   "src": "/img/anime/dandadan.webp",
+   "foco": "50% 40%"
+  },
+  "chainsaw-man": {
+   "src": "/img/anime/chainsaw-man.webp",
+   "foco": "55% 20%"
+  },
+  "spy-x-family": {
+   "src": "/img/anime/spy-x-family.webp",
+   "foco": "55% 40%"
+  },
+  "haikyu": {
+   "src": "/img/anime/haikyu.webp",
+   "foco": "50% 25%"
+  },
+  "demon-slayer": {
+   "src": "/img/anime/demon-slayer.webp",
+   "foco": "50% 35%"
   }
  },
  "equipa": [
