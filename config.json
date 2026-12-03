@@ -18,17 +18,20 @@
   {
    "pessoa": "Guilherme",
    "anime": "kaguya-sama",
-   "foto": "/img/equipa/guilherme.webp"
+   "foto": "/img/equipa/guilherme.webp",
+   "artigo": "O"
   },
   {
    "pessoa": "Rita",
    "anime": "apothecary-diaries",
-   "foto": "/img/equipa/rita.webp"
+   "foto": "/img/equipa/rita.webp",
+   "artigo": "A"
   },
   {
    "pessoa": "Raquel",
    "anime": "ramparts-of-ice",
-   "foto": "/img/equipa/raquel.webp"
+   "foto": "/img/equipa/raquel.webp",
+   "artigo": "A"
   }
  ]
 }
