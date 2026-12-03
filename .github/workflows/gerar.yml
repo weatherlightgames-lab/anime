@@ -33,5 +33,5 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -qm "Anime: $(date -u +%F\ %H:%M)"
-            git push -q origin HEAD:main && sleep 60 && python3 ferramentas/indexnow.py https://anime.weatherlightgames.pt
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && { sleep 60; python3 ferramentas/indexnow.py https://anime.weatherlightgames.pt; break; }; sleep 5; done
           fi
