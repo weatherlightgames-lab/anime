@@ -1,0 +1,37 @@
+name: Gerar site
+# De hora a hora (e à mão): lê o catálogo de anime que o bot das novidades junta e volta a gerar o site.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config.json", "img/**"]
+permissions:
+  contents: write
+concurrency:
+  group: gerar
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/checkout@v4
+        with:
+          repository: weatherlightgames-lab/novidades
+          path: _nov
+      - name: Gerar páginas
+        run: python3 _nov/bot/anime_site.py --saida .
+      - name: Publicar
+        run: |
+          rm -rf _nov
+          git config user.name "Weatherlight Bot"
+          git config user.email "noreply@github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -qm "Anime: $(date -u +%F\ %H:%M)"
+            git push -q origin HEAD:main && sleep 60 && python3 ferramentas/indexnow.py https://anime.weatherlightgames.pt
+          fi

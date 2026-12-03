@@ -1,0 +1,9 @@
+{
+ "_nota": "Imagens dos animes (stills enviados pela equipa, em /img/anime/) e os cartões 'O que a equipa está a ver'.",
+ "imagens": {},
+ "equipa": [
+  {"pessoa": "Guilherme", "anime": "kaguya-sama"},
+  {"pessoa": "Rita", "anime": "apothecary-diaries"},
+  {"pessoa": "Raquel", "anime": "ramparts-of-ice"}
+ ]
+}
