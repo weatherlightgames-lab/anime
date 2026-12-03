@@ -117,5 +117,9 @@
    "foto": "/img/equipa/raquel.webp",
    "artigo": "A"
   }
- ]
+ ],
+ "prendas": {
+  "src": "/img/prendas.webp",
+  "foco": "50% 62%"
+ }
 }
