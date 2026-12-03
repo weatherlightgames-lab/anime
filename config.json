@@ -88,6 +88,10 @@
   "re-zero": {
    "src": "/img/anime/re-zero.webp",
    "foco": "70% 35%"
+  },
+  "pokemon": {
+   "src": "/img/anime/pokemon.webp",
+   "foco": "50% 40%"
   }
  },
  "equipa": [
