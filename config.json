@@ -19,7 +19,7 @@
   },
   "hatsune-miku": {
    "src": "/img/anime/hatsune-miku.webp",
-   "foco": "45% 35%"
+   "foco": "50% 30%"
   },
   "frieren": {
    "src": "/img/anime/frieren.webp",
@@ -27,7 +27,7 @@
   },
   "jujutsu-kaisen": {
    "src": "/img/anime/jujutsu-kaisen.webp",
-   "foco": "50% 45%"
+   "foco": "50% 35%"
   },
   "dandadan": {
    "src": "/img/anime/dandadan.webp",
@@ -35,11 +35,11 @@
   },
   "chainsaw-man": {
    "src": "/img/anime/chainsaw-man.webp",
-   "foco": "55% 20%"
+   "foco": "65% 40%"
   },
   "spy-x-family": {
    "src": "/img/anime/spy-x-family.webp",
-   "foco": "55% 40%"
+   "foco": "45% 30%"
   },
   "haikyu": {
    "src": "/img/anime/haikyu.webp",
@@ -47,7 +47,7 @@
   },
   "demon-slayer": {
    "src": "/img/anime/demon-slayer.webp",
-   "foco": "50% 35%"
+   "foco": "55% 35%"
   },
   "gundam": {
    "src": "/img/anime/gundam.webp",
@@ -75,7 +75,7 @@
   },
   "jojo": {
    "src": "/img/anime/jojo.webp",
-   "foco": "50% 35%"
+   "foco": "50% 30%"
   },
   "sakamoto-days": {
    "src": "/img/anime/sakamoto-days.webp",
@@ -87,7 +87,7 @@
   },
   "re-zero": {
    "src": "/img/anime/re-zero.webp",
-   "foco": "50% 20%"
+   "foco": "70% 35%"
   }
  },
  "equipa": [
