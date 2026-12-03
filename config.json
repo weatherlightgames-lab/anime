@@ -92,6 +92,10 @@
   "pokemon": {
    "src": "/img/anime/pokemon.webp",
    "foco": "50% 40%"
+  },
+  "sailor-moon": {
+   "src": "/img/anime/sailor-moon.webp",
+   "foco": "50% 35%"
   }
  },
  "equipa": [
