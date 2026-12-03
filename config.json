@@ -23,7 +23,7 @@
   },
   "frieren": {
    "src": "/img/anime/frieren.webp",
-   "foco": "50% 35%"
+   "foco": "50% 12%"
   },
   "jujutsu-kaisen": {
    "src": "/img/anime/jujutsu-kaisen.webp",
@@ -39,7 +39,7 @@
   },
   "spy-x-family": {
    "src": "/img/anime/spy-x-family.webp",
-   "foco": "45% 30%"
+   "foco": "50% 22%"
   },
   "haikyu": {
    "src": "/img/anime/haikyu.webp",
@@ -47,7 +47,7 @@
   },
   "demon-slayer": {
    "src": "/img/anime/demon-slayer.webp",
-   "foco": "55% 35%"
+   "foco": "45% 38%"
   },
   "gundam": {
    "src": "/img/anime/gundam.webp",
@@ -59,7 +59,7 @@
   },
   "dragon-ball": {
    "src": "/img/anime/dragon-ball.webp",
-   "foco": "45% 30%"
+   "foco": "50% 14%"
   },
   "naruto": {
    "src": "/img/anime/naruto.webp",
@@ -83,7 +83,7 @@
   },
   "evangelion": {
    "src": "/img/anime/evangelion.webp",
-   "foco": "60% 30%"
+   "foco": "60% 8%"
   },
   "re-zero": {
    "src": "/img/anime/re-zero.webp",
