@@ -5,10 +5,10 @@
 ## Animes
 
 - [One Piece em Évora](https://anime.weatherlightgames.pt/one-piece/): 54 produtos disponíveis
-- [Jujutsu Kaisen em Évora](https://anime.weatherlightgames.pt/jujutsu-kaisen/): 18 produtos disponíveis
 - [Frieren em Évora](https://anime.weatherlightgames.pt/frieren/): 17 produtos disponíveis
 - [Hatsune Miku em Évora](https://anime.weatherlightgames.pt/hatsune-miku/): 17 produtos disponíveis
 - [Dandadan em Évora](https://anime.weatherlightgames.pt/dandadan/): 16 produtos disponíveis
+- [Jujutsu Kaisen em Évora](https://anime.weatherlightgames.pt/jujutsu-kaisen/): 16 produtos disponíveis
 - [Pokémon em Évora](https://anime.weatherlightgames.pt/pokemon/): 11 produtos disponíveis
 - [Chainsaw Man em Évora](https://anime.weatherlightgames.pt/chainsaw-man/): 10 produtos disponíveis
 - [Spy x Family em Évora](https://anime.weatherlightgames.pt/spy-x-family/): 9 produtos disponíveis
