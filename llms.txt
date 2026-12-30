@@ -4,7 +4,7 @@
 
 ## Animes
 
-- [One Piece em Évora](https://anime.weatherlightgames.pt/one-piece/): 50 produtos disponíveis
+- [One Piece em Évora](https://anime.weatherlightgames.pt/one-piece/): 49 produtos disponíveis
 - [Hatsune Miku em Évora](https://anime.weatherlightgames.pt/hatsune-miku/): 19 produtos disponíveis
 - [Frieren em Évora](https://anime.weatherlightgames.pt/frieren/): 17 produtos disponíveis
 - [Dandadan em Évora](https://anime.weatherlightgames.pt/dandadan/): 16 produtos disponíveis
@@ -18,8 +18,8 @@
 - [Demon Slayer em Évora](https://anime.weatherlightgames.pt/demon-slayer/): 5 produtos disponíveis
 - [Dragon Ball em Évora](https://anime.weatherlightgames.pt/dragon-ball/): 5 produtos disponíveis
 - [Oshi no Ko em Évora](https://anime.weatherlightgames.pt/oshi-no-ko/): 5 produtos disponíveis
-- [JoJo's Bizarre Adventure em Évora](https://anime.weatherlightgames.pt/jojo/): 3 produtos disponíveis
 - [Naruto em Évora](https://anime.weatherlightgames.pt/naruto/): 3 produtos disponíveis
+- [JoJo's Bizarre Adventure em Évora](https://anime.weatherlightgames.pt/jojo/): 2 produtos disponíveis
 - [Gundam em Évora](https://anime.weatherlightgames.pt/gundam/): 84 produtos disponíveis
 - [Re:Zero em Évora](https://anime.weatherlightgames.pt/re-zero/): 1 produtos disponíveis
 - [Sailor Moon em Évora](https://anime.weatherlightgames.pt/sailor-moon/): 1 produtos disponíveis
